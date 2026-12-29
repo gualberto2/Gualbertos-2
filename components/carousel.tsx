@@ -20,12 +20,28 @@ const Carousel: React.FC<CarouselProps> = ({ items }) => {
 
   return (
     <div className="flex flex-row justify-between items-center w-screen">
-      <button onClick={prevSlide} className="text-5xl">
-        <BiChevronLeft className="bg-green-900 text-white rounded-full " />
+      <button
+        type="button"
+        onClick={prevSlide}
+        className="text-5xl"
+        aria-label="Previous slide"
+      >
+        <BiChevronLeft
+          className="bg-green-900 text-white rounded-full "
+          aria-hidden="true"
+        />
       </button>
       <div className="w-full px-2">{items[currentIndex]}</div>
-      <button onClick={nextSlide} className="text-5xl">
-        <BiChevronRight className="bg-green-900 text-white rounded-full " />
+      <button
+        type="button"
+        onClick={nextSlide}
+        className="text-5xl"
+        aria-label="Next slide"
+      >
+        <BiChevronRight
+          className="bg-green-900 text-white rounded-full "
+          aria-hidden="true"
+        />
       </button>
     </div>
   );
